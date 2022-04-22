@@ -1,8 +1,8 @@
 🏡 &nbsp;&nbsp;&nbsp;&nbsp;[Home](https://github.com/guidesmiths/license-checker/wiki)
 
-:computer: &nbsp;&nbsp;&nbsp;[Releases](https://github.com/guidesmiths/license-checker/releases)
+:computer:&nbsp;&nbsp;&nbsp;[Releases](https://github.com/guidesmiths/license-checker/releases)
 
-:mega: &nbsp;&nbsp;&nbsp;[Issues](https://github.com/guidesmiths/license-checker/issues)
+:mega:&nbsp;&nbsp;&nbsp;[Issues](https://github.com/guidesmiths/license-checker/issues)
 
 
 **Version 2**
