@@ -8,4 +8,3 @@
 **Version 2**
 - [Migration Guide](https://github.com/guidesmiths/license-checker/wiki/V2-Migration-Guide)
 
-**Version 1**
