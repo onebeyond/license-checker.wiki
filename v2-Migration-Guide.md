@@ -2,7 +2,7 @@
 
 This document aims to provide a guide for users upgrading from v1 to v2. Since this library is in an early stage, we might implement some breaking changes in order to make it more convenient to use, based on users' feedback. Apologies in advance for the possible inconvenience.
 
-## ⚠️  Breaking changes
+## :bomb: Breaking changes
 
 ### `failOn` option no longer needs commas
 
@@ -20,7 +20,7 @@ npx @guidesmiths/license-checker --failOn license1 license2
 
 :exclamation: Please, be aware that if you continue passing the comma-separated values on v2, it will be handled as a **unique license name**, which is probably something you do not want.
 
-## :mag_right: Other changes
+## :sparkles: Other changes
 
 ### `failOn` accepts RegExp
 
