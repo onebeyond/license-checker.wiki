@@ -1,4 +1,4 @@
-![licence-checker-logo](./images/licence%20checker.png)
+![licence-checker-logo](./images/licence_checker.png)
 
 🏡 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/guidesmiths/license-checker/wiki" target="_blank">Home</a>
 
