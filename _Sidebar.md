@@ -1,10 +1,10 @@
-🏡 &nbsp;&nbsp;&nbsp;&nbsp;[Home](https://github.com/guidesmiths/license-checker/wiki)
+🏡 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/guidesmiths/license-checker/wiki" target="_blank">Home</a>
 
-:computer:&nbsp;&nbsp;&nbsp;[Releases](https://github.com/guidesmiths/license-checker/releases)
+:computer:&nbsp;&nbsp;&nbsp;<a href="https://github.com/guidesmiths/license-checker/releases" target="_blank">Releases</a>
 
-:mega:&nbsp;&nbsp;&nbsp;[Issues](https://github.com/guidesmiths/license-checker/issues)
+:mega:&nbsp;&nbsp;&nbsp;<a href="https://github.com/guidesmiths/license-checker/issues" target="_blank">Issues</a>
 
 
 **Version 2**
-- [Migration Guide](https://github.com/guidesmiths/license-checker/wiki/V2-Migration-Guide)
+- <a href="https://github.com/guidesmiths/license-checker/wiki/V2-Migration-Guide" target="_blank">Migration Guide</a>
 
