@@ -1,6 +1,6 @@
 ![licence-checker-logo](./images/licence_checker.png)
 
-🏡 &nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/guidesmiths/license-checker/wiki" target="_blank">Home</a>
+🏡&nbsp;&nbsp;&nbsp;&nbsp;<a href="https://github.com/guidesmiths/license-checker/wiki" target="_blank">Home</a>
 
 :computer:&nbsp;&nbsp;&nbsp;<a href="https://github.com/guidesmiths/license-checker/releases" target="_blank">Releases</a>
 
