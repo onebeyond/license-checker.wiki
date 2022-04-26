@@ -1,6 +1,4 @@
-<div style="display:flex; align-items:center; justify-content:center">
-  <img alt="logo" src="./images/banner-with-border.svg" width="100%" />
-</div>
+![logo](./images/logo.svg)
 
 <br />
 
