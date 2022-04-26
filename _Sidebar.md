@@ -1,4 +1,8 @@
-![licence-checker-logo](./images/licence_checker.png)
+<div style="display:flex; align-items:center; justify-content:center">
+  <img alt="logo" src="./images/banner-with-border.svg" width="100%" />
+</div>
+
+<br />
 
 ## Licence checker
 
@@ -10,5 +14,6 @@
 
 
 **Version 2**
+
 - <a href="https://github.com/guidesmiths/license-checker/wiki/V2-Migration-Guide" target="_blank">Migration Guide</a>
 
