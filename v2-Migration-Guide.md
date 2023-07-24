@@ -24,10 +24,10 @@ npx @guidesmiths/license-checker --failOn license1 license2
 
 ## :sparkles: Other changes
 
-### `checkLicense` command to validate valid SPDX licenses
+### `check` command to validate valid SPDX licenses
 
 ```sh
-npx @guidesmiths/license-checker --checkLicense MIT
+npx @guidesmiths/license-checker check MIT
 ```
 will output:
 ```sh
