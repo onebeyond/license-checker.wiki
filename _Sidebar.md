@@ -12,9 +12,9 @@
 ### @onebeyond
 **Version 2**
 
-- <a href="https://github.com/guidesmiths/license-checker/wiki/one-beyond/V2-Migration-Guide" target="_blank">Migration Guide</a>
+- <a href="https://github.com/guidesmiths/license-checker/wiki/one-beyond/v2-migration-guide" target="_blank">Migration Guide</a>
 ### @guidesmiths
 **Version 2**
 
-- <a href="https://github.com/guidesmiths/license-checker/wiki/guidesmiths/V2-Migration-Guide" target="_blank">Migration Guide</a>
+- <a href="https://github.com/guidesmiths/license-checker/wiki/guidesmiths/v2-migration-guide" target="_blank">Migration Guide</a>
 
