@@ -9,25 +9,39 @@ This document aims to provide a guide for users upgrading from v1 to v2. Since t
 On v1, you needed to provide the licenses to the `failOn` option as a list of comma-separated values:
 
 ```sh
-npx @guidesmiths/license-checker --failOn license1,license2
+npx @onebeyond/license-checker --failOn license1,license2
 ```
 
 We thought that it would be handier to get rid of the comma and accept several licenses in this fashion:
 
 ```sh
-npx @guidesmiths/license-checker --failOn license1 license2
+npx @onebeyond/license-checker --failOn license1 license2
 ```
 
-:exclamation: Please, be aware that if you continue passing the comma-separated values on v2, it will be handled as a **unique license name**, which is probably something you do not want.
+:exclamation: Licenses have to be valid [SPDX](https://spdx.org/licenses/)
 
 ## :sparkles: Other changes
 
-### `failOn` accepts RegExp
-
-We acknowledge that having to pass the exact values of the licenses is a bit cumbersome, especially taking into consideration the number of variants that some may have. To make that process a bit less painful, the `failOn` option accepts regular expressions now:
+### `check` command to validate valid SPDX licenses
 
 ```sh
-npx @guidesmiths/license-checker --failOn /license1/ license2
+npx @onebeyond/license-checker check MIT
+```
+will output:
+```sh
+License MIT is SPDX compliant
+```
+while 
+```sh
+npx @onebeyond/license-checker check NOTSPDX
+```
+will output:
+```sh
+Error: License "NOTSPDX" is not SPDX compliant. Please visit https://spdx.org/licenses/ for the full list
 ```
 
-In this example, the content enclosed in slashes (`license1`) would be interpreted as a RegExp when matching your dependency packages' licenses. For instance, if you are interested in being alerted of any GPL variants, you may pass `/GPL/`. It will detect all its possible variants (GPL, LGPL, AGPL, etc).
+check if a license is SPDX compliant. It is intended to be used as a standalone command. More info at [https://spdx.org](https://spdx.org/licenses/)
+
+### Double license support
+
+if a package accepts LISENCE1 or LISENCE2 and check for LISENCE1, it will succeed
