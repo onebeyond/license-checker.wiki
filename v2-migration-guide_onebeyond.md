@@ -4,20 +4,21 @@ This document aims to provide a guide for users upgrading from v1 to v2. Since t
 
 ## :bomb: Breaking changes
 
-### `failOn` option no longer needs commas
+### `failOn` option no longer accepts RegExp
 
-On v1, you needed to provide the licenses to the `failOn` option as a list of comma-separated values:
-
-```sh
-npx @onebeyond/license-checker --failOn license1,license2
-```
-
-We thought that it would be handier to get rid of the comma and accept several licenses in this fashion:
+On @guidesmiths/license-checker you could provide regular expresions
 
 ```sh
-npx @onebeyond/license-checker --failOn license1 license2
+npx @guidesmiths/license-checker --failOn /GPL/
 ```
+That is no longer accepted in @onebeyond/license-checker
 
+
+with @onebeyond/license-checker you can use
+
+```sh
+npx @onebeyond/license-checker --failOn AGPL-1.0-or-later GPL-1.0-or-later
+```
 :exclamation: Licenses have to be valid [SPDX](https://spdx.org/licenses/)
 
 ## :sparkles: Other changes
