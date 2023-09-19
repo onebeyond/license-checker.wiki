@@ -4,7 +4,7 @@ This document aims to provide a guide for users upgrading from v1 to v2. Since t
 
 ## :bomb: Breaking changes
 
-### `failOn` option no longer needs commas
+### `failOn` option no longer accepts commas
 
 On v1, you needed to provide the licenses to the `failOn` option as a list of comma-separated values:
 
